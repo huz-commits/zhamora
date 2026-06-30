@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zhamora Hijab — Elegance in Every Thread</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-main">ZHAMORA</span>
+        <span class="logo-sub">HIJAB</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#new-arrival" class="nav-link">New Arrival</a></li>
+        <li><a href="#best-seller" class="nav-link">Best Seller</a></li>
+        <li><a href="#all-collection" class="nav-link">All Collection</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION — FULL SCREEN CAROUSEL
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-carousel">
+
+      <!-- SLIDE 1 — ganti src dengan foto lokal kamu -->
+      <div class="hero-slide active">
+        <img src="lans 1.jpeg" alt="Koleksi Hijab Premium 1" class="hero-img" />
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <p class="hero-eyebrow"></p>
+            <h1 class="hero-title">Elegan di Setiap<br /><em>Helai Kain</em></h1>
+            <p class="hero-sub">Keanggunan yang tak lekang oleh waktu, hadir untuk wanita modern</p>
+            <a href="#new-arrival" class="btn btn-light">Lihat Koleksi</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="hero-slide">
+        <img src="lans 2.jpeg" alt="Koleksi Hijab Premium 2" class="hero-img" />
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <p class="hero-eyebrow"></p>
+            <h1 class="hero-title">Bahan Premium<br /><em>Viscose Airflow</em></h1>
+            <p class="hero-sub">Lembut, adem, dan jatuh sempurna cocok untuk segala momen</p>
+            <a href="#best-seller" class="btn btn-light">Best Seller</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="hero-slide">
+        <img src="lans 3.jpeg" alt="Koleksi Hijab Premium 3" class="hero-img" />
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <p class="hero-eyebrow"></p>
+            <h1 class="hero-title">Tampil Mewah<br /><em>Tanpa Berlebihan</em></h1>
+            <p class="hero-sub">Desain minimalis dengan finishing yang berbicara sendiri</p>
+            <a href="#all-collection" class="btn btn-light">Semua Koleksi</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 4 -->
+      <div class="hero-slide">
+        <img src="lans 4.jpeg" alt="Koleksi Hijab Premium 4" class="hero-img" />
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <p class="hero-eyebrow"></p>
+            <h1 class="hero-title">Eksklusif &<br /><em>Berkelas</em></h1>
+            <p class="hero-sub">Stok terbatas, hadirkan keistimewaan dalam setiap penampilan</p>
+            <a href="#new-arrival" class="btn btn-light">Dapatkan Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dot Indicators -->
+    <div class="hero-dots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+      <span class="dot" data-index="3"></span>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       NEW ARRIVAL SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="section" id="new-arrival">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Just In</p>
+        <h2 class="section-title">New Arrival</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="slider-wrapper">
+        <button class="slider-btn prev" id="arrivalPrev">&#8592;</button>
+        <div class="slider-track" id="arrivalTrack">
+
+          <!-- PRODUK 1 — ganti src dengan foto lokal -->
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="produk baru1.jpeg" alt="Amora Series" />
+              <span class="badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Amora Series</h3>
+              <p class="product-desc">Bahan katun jepang premium, halus, lembut mudah di bentuk</p>
+              <p class="product-price">Rp 85.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Aurel" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="produk baru2.jpeg" alt="Mireya Series" />
+              <span class="badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Mireya Series</h3>
+              <p class="product-desc">Tone earth yang hangat, cocok untuk daily & formal</p>
+              <p class="product-price">Rp 80.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Bella" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="produk baru3.jpeg" alt="Lunea Series" />
+              <span class="badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Lunea Series</h3>
+              <p class="product-desc">Tekstur halus dengan draping yang elegan</p>
+              <p class="product-price">Rp 85.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Clarissa" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="miskah.jpeg" alt="Zyra Series" />
+              <span class="badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Zyra Series</h3>
+              <p class="product-desc">Warna modern, ringan dan breathable</p>
+              <p class="product-price">Rp 85.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Diana" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="produk baru5.jpeg" alt="Hijab Evelyn" />
+              <span class="badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Evelyn series</h3>
+              <p class="product-desc">Motif subtle yang timeless, kesan premium natural</p>
+              <p class="product-price">Rp 90.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Evelyn" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="produk baru6.jpeg" alt="Rania Bronze" />
+              <span class="badge">New</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Rania Bronze</h3>
+              <p class="product-desc">Lembut di kulit sensi, cocok iklim tropis</p>
+              <p class="product-price">Rp 115.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Farah" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+        </div><!-- end slider-track -->
+        <button class="slider-btn next" id="arrivalNext">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       BEST SELLER SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="section section-dark" id="best-seller">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-eyebrow">Pilihan Terfavorit</p>
+        <h2 class="section-title">Best Seller</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="grid-4">
+
+        <div class="product-card card-featured">
+          <div class="product-img-wrap">
+            <img src="zero 1.jpeg" alt=" Zara Premium" />
+            <span class="badge badge-gold">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Zara Premium</h3>
+            <p class="product-desc">Paling banyak dipesan — finishing border emas halus</p>
+            <p class="product-price">Rp 105.000</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Zara%20Premium" target="_blank" class="btn btn-gold btn-sm">Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card card-featured">
+          <div class="product-img-wrap">
+            <img src="zero4.jpeg" alt="Sophia Cream" />
+            <span class="badge badge-gold">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name"> Sophia Cream</h3>
+            <p class="product-desc">Warna krem dan brown, cocok formal maupun kasual</p>
+            <p class="product-price">Rp 95.000</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Sophia%20Cream" target="_blank" class="btn btn-gold btn-sm">Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card card-featured">
+          <div class="product-img-wrap">
+            <img src="produk baru6.jpeg" alt=" Rania Bronze" />
+            <span class="badge badge-gold">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Rania Bronze</h3>
+            <p class="product-desc">Tone bronze hangat yang flattering di semua warna kulit</p>
+            <p class="product-price">Rp 115.000</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Rania%20Bronze" target="_blank" class="btn btn-gold btn-sm">Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card card-featured">
+          <div class="product-img-wrap">
+            <img src="best seller.jpeg" alt="Luna Ivory" />
+            <span class="badge badge-gold">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Luna Ivory</h3>
+            <p class="product-desc">Ivory putih bersih, tampilan bersih dan mewah</p>
+            <p class="product-price">Rp 95.000</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Luna%20Ivory" target="_blank" class="btn btn-gold btn-sm">Pesan Sekarang</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ALL COLLECTION SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="section" id="all-collection">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Semua Produk</p>
+        <h2 class="section-title">All Collection</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="slider-wrapper">
+        <button class="slider-btn prev" id="collectionPrev">&#8592;</button>
+        <div class="slider-track" id="collectionTrack">
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="kolesksi 1.jpeg" alt="Koleksi 1" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Segi Empat</h3>
+              <p class="product-desc">Bahan katun premium, halus dan lembut</p>
+              <p class="product-price">Rp 45.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Almira" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="zero3.jpeg" alt="Koleksi 2" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Aurelle Motif</h3>
+              <p class="product-desc">Motif floral klasik, terkesan eksklusif dan artsy</p>
+              <p class="product-price">Rp 105.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Bintang" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi3.jpeg" alt="Koleksi 3" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Pashmina Kaos</h3>
+              <p class="product-desc">Katun airflow yang lembut adem dan ringan</p>
+              <p class="product-price">Rp 50.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Camilla" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi4.jpeg" alt="Koleksi 4" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Pashmina Viscose</h3>
+              <p class="product-desc">Pashmina mewah halus lembut, bisa dipakai berbagai gaya</p>
+              <p class="product-price">Rp 55.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Devina" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi5.jpeg" alt="Koleksi 5" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Bergo instan</h3>
+              <p class="product-desc">Jersey spandex, elastis dan nyaman seharian</p>
+              <p class="product-price">Rp 40.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Elara" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi6.jpeg" alt="Koleksi 6" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Pashmina kaos jersey</h3>
+              <p class="product-desc">Adem , flowly, strech dan nyaman digunakan aktivitas</p>
+              <p class="product-price">Rp 43.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Fiona" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi7.jpeg" alt="Koleksi 7" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Mukena Rayon 2in1</h3>
+              <p class="product-desc">Katun rayon premium, adem halus menyerap keringat dan tidak menerawang</p>
+              <p class="product-price">Rp 250.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Giselle" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="zero2.jpeg" alt="Koleksi 8" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Pashmina Voal</h3>
+              <p class="product-desc">Voal premium anti kusut, cocok untuk travelling</p>
+              <p class="product-price">Rp 43.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Hana" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi9.jpeg" alt="Koleksi 9" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Ciput euro ninja premium</h3>
+              <p class="product-desc">rayon premium, nyaman dipakailembut dan adem</p>
+              <p class="product-price">Rp 20.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Irene" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap"><img src="koleksi10.jpeg" alt="Koleksi 10" /></div>
+            <div class="product-info">
+              <h3 class="product-name">Ciput tali kaos premium</h3>
+              <p class="product-desc">Bahan rayon premium, nyaman dipakai lembut dan adem</p>
+              <p class="product-price">Rp 15.000</p>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20Hijab%20Jasmine" target="_blank" class="btn btn-dark btn-sm">Pesan Sekarang</a>
+            </div>
+          </div>
+
+        </div>
+        <button class="slider-btn next" id="collectionNext">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="section section-cream" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Kata Mereka</p>
+        <h2 class="section-title">Testimonials</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="testi-grid">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Bahannya beneran premium, adem banget dipakai seharian. Warnanya juga persis kayak di foto, gak tipu-tipu. Udah repeat order 3 kali!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div>
+              <p class="testi-name">Anisa Rahma</p>
+              <p class="testi-loc">Jakarta · Pembeli Setia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-featured">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Akhirnya nemu hijab yang beneran terlihat mahal tapi harganya worth it. Packagingnya juga cantik banget, puas banget!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">S</div>
+            <div>
+              <p class="testi-name">Clarissa</p>
+              <p class="testi-loc">Surabaya · Verified Buyer</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Respon admin cepat, pengiriman aman, dan produknya melewati ekspektasi. Hijab Zara Premium jadi favorit buat ke kantor!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">D</div>
+            <div>
+              <p class="testi-name">Dewi Lestari</p>
+              <p class="testi-loc">Bandung · Pelanggan Baru</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT US SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-wrap">
+        <div class="about-img-wrap">
+          <!-- ganti src dengan foto brand/produk kamu -->
+          <img src="zhamora.jpeg" alt="About Zhamora Hijab" />
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title" style="text-align:left">Lahir dari Cinta<br /><em>akan Keanggunan</em></h2>
+          <div class="title-line" style="margin:1.2rem 0 1.8rem"></div>
+          <p>Zhamora Hijab lahir dari satu keyakinan sederhana: setiap wanita berhak tampil anggun tanpa harus berkorban kenyamanan. Berawal dari garasi kecil di 2020, kami kini melayani ribuan pelanggan di seluruh Indonesia.</p>
+          <p>Setiap produk kami dirancang dengan memilih bahan terbaik — termasuk <strong>Viscose Airflow</strong> pilihan yang dikenal lembut, adem, dan jatuh sempurna di tubuh. Kami percaya bahwa kemewahan sejati ada pada detail yang terasa, bukan sekadar terlihat.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">5000+</span>
+              <span class="stat-label">Pelanggan Puas</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Varian Produk</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">4.9</span>
+              <span class="stat-label">Rating Rata-rata</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="nav-logo" style="display:inline-flex;margin-bottom:1rem">
+            <span class="logo-main" style="color:#F5EFE6">Zhamora</span>
+            <span class="logo-sub" style="color:#C8956A">HIJAB</span>
+          </div>
+          <p>Keanggunan dalam setiap helai kain. Premium, nyaman, dan timeless untuk wanita modern Indonesia.</p>
+          <div class="social-links">
+            <!-- Instagram SVG -->
+            <a href="https://instagram.com/naurahijab" target="_blank" class="social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <!-- TikTok SVG -->
+            <a href="https://tiktok.com/@naurahijab" target="_blank" class="social-icon" aria-label="TikTok">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#new-arrival">New Arrival</a></li>
+            <li><a href="#best-seller">Best Seller</a></li>
+            <li><a href="#all-collection">All Collection</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <ul class="no-link">
+            <li>Senin – Jumat : 08.00 – 21.00 WIB</li>
+            <li>Sabtu : 09.00 – 20.00 WIB</li>
+            <li>Minggu : 10.00 – 18.00 WIB</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <ul class="no-link">
+            <li>📞 +62 812-3456-7890</li>
+            <li>✉️ hello@zhamorahijab.id</li>
+            <li style="margin-top:.8rem">Order via WhatsApp tersedia<br />selama jam operasional</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Zhamora Hijab. All rights reserved. Dibuat oleh Huzma Annisa 24110310039.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
